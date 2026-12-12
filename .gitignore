@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local assistant data, credentials and Rekordbox files
+/.local-data/
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+masterPlaylists*.xml
+rekordbox*.xml
+*.mp3
+*.wav
+*.aif
+*.aiff
+*.flac
+*.m4a
+*.aac
+*.alac
+*.ogg
+*.opus
+*.wma
